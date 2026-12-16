@@ -12,7 +12,7 @@ class MansApp extends StatelessWidget{
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorSchemeSeed: const Color(0xFF1736C4),
-        textTheme: GoogleFonts.poppinsTextTheme(),
+        textTheme: GoogleFonts.interTextTheme(),
         useMaterial3: true,
       ),
       home: const LandingPage(),
