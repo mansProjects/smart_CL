@@ -68,8 +68,9 @@ const LandingPage({super.key});
                             Positioned(
                                       // Ma photo landing
                                       top: 0,
-                                      left: -100,
+                                      left: -200,
                                       right: 0,
+                                      bottom: -100,
                                           // Collé en haut, et étiré sur toute la largeur.
                                       height: MediaQuery.of(context).size.height * 0.55,
                                           // MediaQuery donne la taille de l'écran.
